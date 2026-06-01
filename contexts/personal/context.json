@@ -1,0 +1,7 @@
+{
+  "name": "Personal",
+  "color": "#6366f1",
+  "workspace": "/workspaces/personal",
+  "description": "Personal assistant — default context for everyday tasks.\nKeywords: personal, email, calendar, schedule, reminder, research, general question.\nRoute here for: personal email or calendar management, general knowledge questions, reminders, anything that doesn't clearly fit another context. This is the fallback.",
+  "model": "claude-sonnet-4-6"
+}

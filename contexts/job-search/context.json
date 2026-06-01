@@ -1,0 +1,7 @@
+{
+  "name": "Job Search",
+  "color": "#10b981",
+  "workspace": "/workspaces/job-search",
+  "description": "Job search agent — researches roles, scores fit, generates tailored resumes, tracks applications.\nKeywords: job, role, company, resume, application, interview, salary, recruiter, LinkedIn, offer.\nRoute here for: anything related to finding roles, preparing applications, or tracking the pipeline.",
+  "model": "claude-sonnet-4-6"
+}

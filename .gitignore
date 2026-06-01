@@ -1,0 +1,41 @@
+# Environment
+.env
+.env.local
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+
+# Logs
+*.log
+logs/
+
+# Database
+*.sqlite
+*.db
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+
+# Context memory (personal data — keep out of version control)
+contexts/*/memory/*.md
+!contexts/*/memory/.gitkeep
+
+# Credentials
+*.pem
+*.key
+token.json
+credentials.json

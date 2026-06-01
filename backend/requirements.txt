@@ -1,0 +1,9 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+claude-agent-sdk>=0.1.0
+aiosqlite>=0.20.0
+apscheduler>=3.10.0
+pyjwt>=2.9.0
+python-multipart>=0.0.18
+Pillow>=10.0
+PyMuPDF>=1.23

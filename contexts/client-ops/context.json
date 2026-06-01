@@ -1,0 +1,7 @@
+{
+  "name": "Client Ops",
+  "color": "#f59e0b",
+  "workspace": "/workspaces/client-ops",
+  "description": "Client operations assistant — project tracking, status updates, meeting prep, deliverable management.\nKeywords: client, project, deliverable, meeting, update, proposal, invoice, timeline.\nRoute here for: anything related to client work, project management, or business operations.",
+  "model": "claude-sonnet-4-6"
+}
